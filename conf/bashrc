@@ -94,3 +94,8 @@ unset PYTHONPATH
 
 # Run gvim with Wayland, rather than X11
 export GVIM_ENABLE_WAYLAND=1
+
+# My private configuration
+if [ -e ~/.bashrc_private ]; then
+    source ~/.bashrc_private
+fi
