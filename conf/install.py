@@ -11,6 +11,7 @@ import subprocess
 
 SYSTEMD = False
 FILES = [
+    # source => destination relative to $HOME
     'gdbinit',
     'gitconfig',
     'gvimrc',
@@ -20,6 +21,7 @@ FILES = [
     ('gtk.css', '.config/gtk-3.0/gtk.css'),
     ('myprojects_scm_config', 'myprojects/scm_config'),
     ('python_scm_config', 'python/scm_config'),
+    ('pip.conf', '.config/pip/pip.conf'),
 ]
 if platform.startswith('freebsd'):
     FILES.append(('bashrc', '.bash_profile'))
