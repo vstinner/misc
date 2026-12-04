@@ -5,7 +5,8 @@ ui = auto
 [core]
 # Disable all hooks for security (avoid executing arbitrary commands on
 # untrusted Git repositories). Similar to "git commit --no-verify"
-# and "git push --no-verify".
+# and "git push --no-verify". This protection is weak: a repository
+# can override core.hooksPath in a local .git/config configuration.
 hooksPath = /dev/null
 
 [user]
